@@ -1,3 +1,3 @@
-Welcome to the blender-sculpting-layers wiki!
+Welcome to the Blender Sculpting Layer wiki!
 
 Working Progress
